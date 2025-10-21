@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  brain-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: cerveau-inference-ia
+    ports:
+      - "8000:8000"
+    environment:
+      - BRAIN_API_KEY=${BRAIN_API_KEY:-your-secret-brain-api-key}
+      - APP_NAME=Cerveau d'Inférence IA
+      - APP_VERSION=1.0.0
+      - DEBUG=False
+      - HOST=0.0.0.0
+      - PORT=8000
+      - ALLOWED_ORIGINS=*
+      - MODELS_CONFIG_PATH=models_config.json
+      - REQUEST_TIMEOUT=60
+      - CARBON_EMISSION_FACTOR=0.00034
+    volumes:
+      - ./models_config.json:/app/models_config.json:ro
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s

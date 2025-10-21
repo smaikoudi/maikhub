@@ -1,0 +1,102 @@
+{
+  "models": [
+    {
+      "name": "GPT-4o",
+      "provider": "OpenAI",
+      "description": "Le dernier modèle phare d'OpenAI multi-modal, capable de traiter texte et images avec des performances exceptionnelles.",
+      "tags": ["text", "multimodal", "vision"],
+      "type": "text"
+    },
+    {
+      "name": "GPT-4o-mini",
+      "provider": "OpenAI",
+      "description": "Version compacte et économique de GPT-4o, optimisée pour la rapidité et le coût.",
+      "tags": ["text", "multimodal", "fast"],
+      "type": "text"
+    },
+    {
+      "name": "GPT-4-turbo",
+      "provider": "OpenAI",
+      "description": "Modèle GPT-4 optimisé avec une fenêtre de contexte étendue (128k tokens).",
+      "tags": ["text", "large-context"],
+      "type": "text"
+    },
+    {
+      "name": "GPT-3.5-turbo",
+      "provider": "OpenAI",
+      "description": "Modèle rapide et économique pour des tâches conversationnelles standard.",
+      "tags": ["text", "fast", "economical"],
+      "type": "text"
+    },
+    {
+      "name": "DALL-E 3",
+      "provider": "OpenAI",
+      "description": "Modèle de génération d'images de haute qualité avec compréhension avancée du langage naturel.",
+      "tags": ["image-generation", "creative"],
+      "type": "image"
+    },
+    {
+      "name": "Mistral-Large-Latest",
+      "provider": "Mistral",
+      "description": "Le modèle le plus performant de Mistral AI, excellent pour le raisonnement et les tâches complexes.",
+      "tags": ["text", "reasoning", "multilingual"],
+      "type": "text"
+    },
+    {
+      "name": "Mistral-Medium-Latest",
+      "provider": "Mistral",
+      "description": "Équilibre optimal entre performance et coût pour des cas d'usage variés.",
+      "tags": ["text", "balanced"],
+      "type": "text"
+    },
+    {
+      "name": "Mistral-Small-Latest",
+      "provider": "Mistral",
+      "description": "Modèle compact et rapide, idéal pour des requêtes simples et à faible latence.",
+      "tags": ["text", "fast", "economical"],
+      "type": "text"
+    },
+    {
+      "name": "Open-Mistral-7B",
+      "provider": "Mistral",
+      "description": "Modèle open-source de 7 milliards de paramètres, rapide et efficace.",
+      "tags": ["text", "open-source", "fast"],
+      "type": "text"
+    },
+    {
+      "name": "Open-Mixtral-8x7B",
+      "provider": "Mistral",
+      "description": "Modèle Mixture-of-Experts open-source offrant d'excellentes performances.",
+      "tags": ["text", "open-source", "moe"],
+      "type": "text"
+    },
+    {
+      "name": "Claude-3-5-Sonnet-20241022",
+      "provider": "Anthropic",
+      "description": "Le dernier modèle Claude Sonnet 3.5, alliant intelligence, rapidité et créativité.",
+      "tags": ["text", "reasoning", "creative", "coding"],
+      "type": "text"
+    },
+    {
+      "name": "Claude-3-Opus-20240229",
+      "provider": "Anthropic",
+      "description": "Le modèle le plus puissant d'Anthropic pour les tâches les plus complexes.",
+      "tags": ["text", "reasoning", "premium"],
+      "type": "text"
+    },
+    {
+      "name": "Claude-3-Sonnet-20240229",
+      "provider": "Anthropic",
+      "description": "Équilibre entre intelligence et rapidité pour une large gamme de tâches.",
+      "tags": ["text", "balanced"],
+      "type": "text"
+    },
+    {
+      "name": "Claude-3-Haiku-20240307",
+      "provider": "Anthropic",
+      "description": "Modèle ultra-rapide et économique, parfait pour des interactions à haute fréquence.",
+      "tags": ["text", "fast", "economical"],
+      "type": "text"
+    }
+  ]
+}
